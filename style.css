@@ -1,0 +1,34 @@
+body {
+    background-color: #e6d8c5;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header {
+    background-color: #775f3c;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+nav {
+    background-color: #604b30;
+}
+
+footer {
+    background-color: #826743;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.product-img {
+    width: 100%;         
+    height: 550px;       
+    object-fit: cover;    
+}
+
+.personel-img {
+    width: 80%;         
+    height: 400px;       
+    object-fit: cover;    
+}
